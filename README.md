@@ -31,7 +31,7 @@ I am a Mathematics and Computer Science undergraduate driven by the intersection
 
 ## 🛠️ Technical Stack & Proficiencies
 
-### Core Programming Languages
+
 | Language | Proficiency & Domain Application |
 | :--- | :--- |
 | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | **Primary stack for Data Science, ML & Security Scripting.** Data wrangling, statistical modeling, deep learning, automation, and vulnerability analysis. |
