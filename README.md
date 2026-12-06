@@ -136,7 +136,7 @@ I am a Mathematics and Computer Science undergraduate driven by the intersection
 ## 📫 Let's Connect
 
 - **GitHub:** [@its-rolls](https://github.com/its-rolls)
-- **LinkedIn:** [linkedin.com/in/https://www.linkedin.com/in/rodney-njiru-a45679265/](https://linkedin.com/in/https://www.linkedin.com/in/rodney-njiru-a45679265/)
+- **LinkedIn:** [linkedin.com/in/https://www.linkedin.com/in/rodney-njiru-a45679265/](https://www.linkedin.com/in/rodney-njiru-a45679265/)
 - **Email:** [rodneynjiru275@gmail.com](mailto:rodneynjiru275@gmail.com)
 
 <div align="center">
