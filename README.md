@@ -10,7 +10,7 @@
 https://img.shields.io/twitter/url
 
 
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rodneynjiru275@gmail.com)
 
 *Building secure, data-driven systems from low-level memory management to scalable machine learning pipelines.*
 
