@@ -7,7 +7,7 @@
 [![GitHub Followers](https://img.shields.io/github/followers/its-rolls?label=Follow&style=social)](https://github.com/its-rolls)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
 [!twitter](https://img.shields.io/twitter/follow/:https://x.com/huvbngc)
-https://img.shields.io/twitter/url
+https://img.shieldgggs.io/twitter/url
 
 
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rodneynjiru275@gmail.com)
